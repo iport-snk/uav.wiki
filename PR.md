@@ -1,3 +1,18 @@
+**Features**
+
+* Publish live streams to the server
+* Read live streams from the server
+* Streams are automatically converted from a protocol to another
+* Serve multiple streams at once in separate paths
+* Record streams to disk
+* Authenticate users; use internal or external authentication
+* Redirect readers to other RTSP servers (load balancing)
+* Query and control the server through the API
+* Reload the configuration without disconnecting existing clients (hot reloading)
+* Read Prometheus-compatible metrics
+* Run hooks (external commands) when clients connect, disconnect, read or publish streams
+* Compatible with Linux, Windows and macOS, does not require any dependency or interpreter, it's a single executable
+
 * https://www.tomshardware.com/how-to/use-raspberry-pi-camera-with-bullseye
 * https://urpylka.com/posts/post-59/
 
