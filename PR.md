@@ -15,7 +15,7 @@
 `# gst-launch-1.0 v4l2src device=/dev/video0 ! 'video/x-raw-yuv,width=640,height=480' !  x264enc pass=qual quantizer=20 tune=zerolatency ! rtph264pay ! udpsink host=127.0.0.1 port=1234`
 
 # [mediamtx](https://github.com/bluenviron/mediamtx#rtsp-cameras-and-servers)
-`pi# docker run --rm -it --network=host --privileged --tmpfs /dev/shm:exec -v /run/udev:/run/udev:ro -e MTX_PATHS_CAM_SOURCE=rpiCamera bluenviron/mediamtx:latest-rpi`
+`# docker run --rm -it --network=host --privileged --tmpfs /dev/shm:exec -v /run/udev:/run/udev:ro -e MTX_PATHS_CAM_SOURCE=rpiCamera bluenviron/mediamtx:latest-rpi`
 
 run vlc 
 `vlc --network-caching=50 --rtsp-tcp rtsp://192.168.1.224:8554/cam`
