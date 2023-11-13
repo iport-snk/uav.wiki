@@ -2,6 +2,8 @@
 * https://www.tomshardware.com/how-to/use-raspberry-pi-camera-with-bullseye
 * https://urpylka.com/posts/post-59/
 
+### [RTSP streaming from Raspberry PI](https://gist.github.com/osirisinferi/ed24a0d6fb6d25c16e4cb9d90834b4e0#rtsp-streaming-from-raspberry-pi)
+
 ### prerequisites
 1. `$ sudo apt-get install libx264-dev libjpeg-dev`
 1. `$ sudo apt-get install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-bad1.0-dev gstreamer1.0-plugins-ugly gstreamer1.0-tools  gstreamer1.0-gl gstreamer1.0-gtk3`
