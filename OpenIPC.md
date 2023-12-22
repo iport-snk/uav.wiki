@@ -1,0 +1,1 @@
+ssc338q [UART, USB](https://ipcamtalk.com/threads/serial-connection-to-module.67951/)
